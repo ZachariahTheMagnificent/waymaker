@@ -145,6 +145,7 @@ already map to them!
 Here's an example of C/C++ code that uses WASI:
 
 ```cpp
+import std;
 ```
 
 If you think it just looks like regular C++ code, it's because it is!
